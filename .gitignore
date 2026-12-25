@@ -1,0 +1,27 @@
+# C / C++ build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.so
+*.dylib
+*.a
+*.d
+*.dSYM/
+a.out
+
+# Profiling / trace / logs
+perf.data
+perf.data.old
+*.log
+*.pcap
+*.pcapng
+
+# Editor & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
