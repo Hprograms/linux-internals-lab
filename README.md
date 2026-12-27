@@ -35,6 +35,7 @@ Docker や nginx、クラウドサービスなど普段利用している技術�
 | ディレクトリ / ファイル | 内容 |
 | :--- | :--- |
 | [docs/setup.md](./docs/setup.md) | VM 環境構築・使用ツールのセットアップ記録 |
+| [docs/experiments.md](./docs/experiments.md) | 全章を通した検証履歴（時系列一覧） |
 | [01-process-thread/](./01-process-thread/) | プロセス・スレッド（`fork`/`exec`、コンテキストスイッチ、マルチスレッド） |
 | [02-memory/](./02-memory/) | メモリ管理（仮想メモリ、ページフォルト、スタック/ヒープ、`/proc` 観察） |
 | [03-cpu-arch/](./03-cpu-arch/) | CPU・コンピュータアーキテクチャ（マルチコア並列実行、CPU キャッシュ、負荷計測） |
@@ -49,6 +50,8 @@ Docker や nginx、クラウドサービスなど普段利用している技術�
 - [ ] STEP 4: CPU・コンピュータアーキテクチャ ([03-cpu-arch/](./03-cpu-arch/))
 - [ ] STEP 5: ネットワーク ([04-network/](./04-network/))
 - [ ] STEP 6: コンテナ・インフラ連携 ([05-container-infra/](./05-container-infra/))
+
+個別の検証履歴は [docs/experiments.md](./docs/experiments.md) を参照。
 
 ## 主な学び・まとめ
 
