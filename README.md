@@ -59,3 +59,4 @@ Docker や nginx、クラウドサービスなど普段利用している技術�
 ## 参考資料
 
 - 『試して理解 Linuxのしくみ』（武内覚 著）
+- [Linux man-pages (man7.org)](https://man7.org/linux/man-pages/)
