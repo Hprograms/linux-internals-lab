@@ -45,7 +45,7 @@ Docker や nginx、クラウドサービスなど普段利用している技術�
 ## 進捗
 
 - [x] STEP 1: Linux 環境の構築 ([docs/setup.md](./docs/setup.md))
-- [ ] STEP 2: プロセス・スレッド ([01-process-thread/](./01-process-thread/))
+- [x] STEP 2: プロセス・スレッド ([01-process-thread/](./01-process-thread/))
 - [ ] STEP 3: メモリ管理 ([02-memory/](./02-memory/))
 - [ ] STEP 4: CPU・コンピュータアーキテクチャ ([03-cpu-arch/](./03-cpu-arch/))
 - [ ] STEP 5: ネットワーク ([04-network/](./04-network/))
